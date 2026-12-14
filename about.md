@@ -59,6 +59,7 @@ I write blog posts which are mostly related to computer security. Currently, I'm
       </td>
       <td style="width: 50%; vertical-align: top;">
         <ol style="margin-top: 0;">
+          <li>Apple macOS UDF (kernel out-of-bounds write) - <a href="https://web.archive.org/web/20261214213912/https://support.apple.com/en-us/150144#:~:text=CVE%2D2026%2D145380%3A%20Cem%20Onat%20Karagun">CVE-2026-145380</a></li>
           <li>Apple Kernel (race condition) - <a href="https://web.archive.org/web/20261026210759/https://support.apple.com/en-us/149521#:~:text=CVE%2D2026%2D112501%3A%20Cem%20Onat%20Karagun">CVE-2026-112501</a></li>
           <li>Apple Kernel (use-after-free) - <a href="https://web.archive.org/web/20261026210759/https://support.apple.com/en-us/149521#:~:text=CVE%2D2026%2D112517">CVE-2026-112517</a></li>
           <li>Apple SceneKit (buffer overflow) - <a href="https://web.archive.org/web/20261026210759/https://support.apple.com/en-us/149521#:~:text=CVE%2D2026%2D86991">CVE-2026-86991</a></li>
